@@ -1,0 +1,22 @@
+{
+  "caesar_salad": {"calories": 150, "protein": 5, "saturated_fat": 2, "fiber": 2, "sugar": 1, "sodium": 300},
+  "chicken_wings": {"calories": 290, "protein": 27, "saturated_fat": 5, "fiber": 0, "sugar": 0, "sodium": 800},
+  "club_sandwich": {"calories": 250, "protein": 12, "saturated_fat": 3, "fiber": 2, "sugar": 3, "sodium": 450},
+  "donuts": {"calories": 450, "protein": 5, "saturated_fat": 11, "fiber": 1, "sugar": 25, "sodium": 300},
+  "edamame": {"calories": 120, "protein": 11, "saturated_fat": 1, "fiber": 5, "sugar": 2, "sodium": 10},
+  "french_fries": {"calories": 312, "protein": 3, "saturated_fat": 3, "fiber": 4, "sugar": 0, "sodium": 210},
+  "fried_rice": {"calories": 163, "protein": 4, "saturated_fat": 1, "fiber": 1, "sugar": 1, "sodium": 350},
+  "grilled_salmon": {"calories": 206, "protein": 22, "saturated_fat": 2, "fiber": 0, "sugar": 0, "sodium": 60},
+  "hamburger": {"calories": 250, "protein": 12, "saturated_fat": 4, "fiber": 1, "sugar": 5, "sodium": 400},
+  "hot_dog": {"calories": 290, "protein": 10, "saturated_fat": 9, "fiber": 0, "sugar": 1, "sodium": 800},
+  "ice_cream": {"calories": 200, "protein": 3, "saturated_fat": 7, "fiber": 0, "sugar": 21, "sodium": 50},
+  "macaroni_and_cheese": {"calories": 164, "protein": 5, "saturated_fat": 3, "fiber": 1, "sugar": 2, "sodium": 300},
+  "omelette": {"calories": 154, "protein": 11, "saturated_fat": 4, "fiber": 0, "sugar": 1, "sodium": 150},
+  "pancakes": {"calories": 227, "protein": 6, "saturated_fat": 2, "fiber": 1, "sugar": 6, "sodium": 400},
+  "pizza": {"calories": 266, "protein": 11, "saturated_fat": 4, "fiber": 2, "sugar": 4, "sodium": 600},
+  "spaghetti_bolognese": {"calories": 134, "protein": 6, "saturated_fat": 2, "fiber": 1, "sugar": 2, "sodium": 350},
+  "steak": {"calories": 271, "protein": 25, "saturated_fat": 8, "fiber": 0, "sugar": 0, "sodium": 60},
+  "sushi": {"calories": 143, "protein": 4, "saturated_fat": 0.5, "fiber": 1, "sugar": 6, "sodium": 300},
+  "tacos": {"calories": 226, "protein": 9, "saturated_fat": 4, "fiber": 3, "sugar": 1, "sodium": 300},
+  "waffles": {"calories": 291, "protein": 8, "saturated_fat": 3, "fiber": 1, "sugar": 2, "sodium": 500}
+}

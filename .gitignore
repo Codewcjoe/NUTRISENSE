@@ -1,0 +1,14 @@
+# Data folders
+food-101/
+NutriWise_Data/
+test_images/
+__pycache__/
+
+# Environments
+.venv/
+venv/
+
+# System and temp files
+.DS_Store
+*.csv
+*.h5
