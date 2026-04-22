@@ -1,3 +1,4 @@
+#NOTE:this code was only used for internal analysis of the protytpe.
 import matplotlib.pyplot as plt
 import pandas as pd
 import numpy as np
@@ -39,10 +40,10 @@ for i, (attr, title) in enumerate(attributes):
     axes[i].grid(True, linestyle=':', alpha=0.6)
     axes[i].legend(loc='lower right', fontsize=8)
     
-    # Annotate points for individual food classes
+    
     for j, txt in enumerate(df['Food Class']):
         axes[i].annotate(txt, (df[attr][j], df['F1_Score'][j]), xytext=(5, 5), textcoords='offset points', fontsize=9, alpha=0.8)
 
-plt.suptitle('Multi-Attribute Correlation Analysis: NutriWise Model Performance', fontsize=16, fontweight='bold', y=1.02)
+plt.suptitle('Multi-Attribute Correlation Analysis', fontsize=16, fontweight='bold', y=1.02)
 plt.tight_layout()
 plt.show()
